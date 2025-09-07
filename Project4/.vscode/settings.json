@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": [
+        "src",
+        "submit"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Programming Stuff\\ITSC 2214\\ITSC 2214 JAR Files\\hamcrest-core-1.3.jar",
+        "c:\\Programming Stuff\\ITSC 2214\\ITSC 2214 JAR Files\\itsc2214.jar",
+        "c:\\Programming Stuff\\ITSC 2214\\ITSC 2214 JAR Files\\junit-4.13.2.jar"
+    ]
+}
